@@ -1,0 +1,15 @@
+# Executables
+scheduler
+scheduler.exe
+
+# Object files
+*.o
+src/*.o
+
+# Visual Studio Code / IDE
+.vscode/
+.idea/
+
+# GDB/Core dumps
+core
+*.dSYM/
