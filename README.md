@@ -185,12 +185,10 @@ Run the performance experiment using fixed producers (2), tasks (100000), queue 
 
 | Workers | Tasks  | Queue Capacity | Execution Time (ms) | Speedup |
 | ------- | ------ | -------------- | ------------------- | ------- |
-| 1       | 100000 | 100            | TBD                 | 1.00x   |
-| 2       | 100000 | 100            | TBD                 | TBD     |
-| 4       | 100000 | 100            | TBD                 | TBD     |
-| 8       | 100000 | 100            | TBD                 | TBD     |
-
-> *Note: Execute the commands above on your specific hardware to replace `TBD` with actual measurements.*
+| 1       | 100000 | 100            | 2203.74             | 1.00x   |
+| 2       | 100000 | 100            | 2005.57             | 1.10x   |
+| 4       | 100000 | 100            | 712.35              | 3.09x   |
+| 8       | 100000 | 100            | 430.59              | 5.12x   |
 
 ---
 
